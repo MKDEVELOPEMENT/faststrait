@@ -17,6 +17,16 @@
 
   document.documentElement.classList.add("js");
 
+  /* Coming-soon notice: shown once per visit (browser session); the strip in the header reopens it. */
+  const soon = $("#soon");
+  if (soon && soon.showModal) {
+    const seen = () => { try { return sessionStorage.getItem("fs-soon") === "1"; } catch (e) { return false; } };
+    soon.addEventListener("close", () => { try { sessionStorage.setItem("fs-soon", "1"); } catch (e) {} });
+    $$("[data-soon-close]", soon).forEach((el) => el.addEventListener("click", () => soon.close()));
+    $$("[data-soon-open]").forEach((el) => el.addEventListener("click", () => soon.showModal()));
+    if (!seen()) soon.showModal();
+  }
+
   /* Header */
   const header = $(".header");
   const onScroll = () => header.classList.toggle("solid", window.scrollY > 8);

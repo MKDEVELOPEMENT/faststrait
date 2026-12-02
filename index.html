@@ -16,7 +16,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/styles.css?v=4a3fc53a">
+  <link rel="stylesheet" href="assets/css/styles.css?v=b764d1e3">
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Organization","name":"FastStrait","url":"https://faststrait.com","email":"info@faststrait.com","description":"Cross-border payments between South Africa and the US, UK and EU.","areaServed":["ZA","US","GB","EU"]}
   </script>
@@ -25,6 +25,7 @@
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="header">
+    <div class="soon-bar" role="note"><b>Coming soon</b><span class="long">FastStrait is not yet operating and isn't accepting customers or payments.</span><span class="short">Not yet operating.</span><button type="button" data-soon-open>Read more</button></div>
     <div class="container">
       <a class="logo" href="index.html" aria-label="FastStrait">
         <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#0C1B2A"/><path d="M6.5 10.5h15l-3.5 4.5H6.5z" fill="#3CE0B5"/><path d="M25.5 21.5h-15l3.5-4.5h11.5z" fill="#F6F3EE"/></svg>
@@ -36,15 +37,29 @@
         <a href="#cost">Cost</a>
         <a href="#book">Security</a>
         <a href="#who">Who it's for</a>
-        <a class="m-only" href="#contact">Get started</a>
+        <a class="m-only" href="#contact">Join the waitlist</a>
       </nav>
       <div class="header-actions">
         <a class="btn btn-quiet btn-sm" href="mailto:info@faststrait.com">Email us</a>
-        <a class="btn btn-ink btn-sm" href="#contact">Get started</a>
+        <a class="btn btn-ink btn-sm" href="#contact">Join the waitlist</a>
         <button class="burger" type="button" aria-label="Menu" aria-expanded="false"><span></span></button>
       </div>
     </div>
   </header>
+
+  <dialog class="soon" id="soon" aria-labelledby="soon-title">
+    <div class="soon-body">
+      <span class="soon-tag"><i></i>Coming soon</span>
+      <h2 id="soon-title">FastStrait isn't live yet.</h2>
+      <p><strong>We are not yet operating.</strong> We aren't taking on customers, making payments or accepting funds, and nothing on this site is an offer of financial services.</p>
+      <p>What you'll see is a preview of what we're building. Prices, speeds and figures are illustrative and may change before launch.</p>
+      <div class="soon-actions">
+        <a class="btn btn-ink" href="#contact" data-soon-close>Join the waitlist</a>
+        <button class="btn btn-quiet" type="button" data-soon-close>Preview the site</button>
+      </div>
+      <small>Questions? Email <a href="mailto:info@faststrait.com">info@faststrait.com</a>.</small>
+    </div>
+  </dialog>
 
   <main id="main">
 
@@ -79,8 +94,8 @@
             <div><span>Arrives</span><b class="fast">Within minutes</b></div>
             <div class="save"><span>You save vs a bank</span><b id="q-save">–</b></div>
           </div>
-          <a class="btn btn-ink" href="#contact">Get started</a>
-          <p class="send-note">The fee is indicative while we onboard our first customers. The saving compares a published 2026 bank tariff and the 1.4% average margin businesses pay in the rate.</p>
+          <a class="btn btn-ink" href="#contact">Join the waitlist</a>
+          <p class="send-note">Preview only: FastStrait isn't operating yet, and this estimate shows our planned pricing. The saving compares a published 2026 bank tariff and the 1.4% average margin businesses pay in the rate.</p>
         </form>
       </div>
       <div class="eta" aria-live="polite">
@@ -297,7 +312,7 @@
             </ul>
           </div>
         </div>
-        <p class="cost-foot rv">The bank fee is from a major South African bank's published 2026 business tariff (0.502%, capped at R 760, plus R 122). The margin is the 1.4% global average that businesses pay, measured by the Financial Stability Board in 2025; South African banks don't publish theirs. Any intermediary or receiving fees come on top. The FastStrait fee is indicative while we onboard our first customers.</p>
+        <p class="cost-foot rv">The bank fee is from a major South African bank's published 2026 business tariff (0.502%, capped at R 760, plus R 122). The margin is the 1.4% global average that businesses pay, measured by the Financial Stability Board in 2025; South African banks don't publish theirs. Any intermediary or receiving fees come on top. FastStrait isn't operating yet; its fee is indicative and may change before launch.</p>
       </div>
     </section>
     <!-- Who it's for -->
@@ -390,7 +405,7 @@
           <details><summary>Which countries do you cover?</summary><p>The United States, the United Kingdom and the eurozone, in both directions. That covers most of the trade South African businesses do in dollars, pounds and euros. If you need another corridor, tell us. It shapes what we build next.</p></details>
           <details><summary>How long does a payment take?</summary><p>Conversion takes seconds. Most payments reach the recipient within minutes, depending on their bank and the local payment rail. A first payment to a new recipient can take a little longer while we run our checks.</p></details>
           <details><summary>What does it cost?</summary><p>One fee per payment, shown before you confirm, on top of a rate you can see. No margin hidden in the rate and no monthly subscription. Get in touch for pricing based on your volumes.</p></details>
-          <details><summary>When can we start?</summary><p>We're onboarding a small group of South African importers, exporters and service businesses first. Leave your details and we'll set up a call.</p></details>
+          <details><summary>When can we start?</summary><p>We're not operating yet. We plan to start with a small group of South African importers, exporters and service businesses. Join the waitlist and we'll be in touch before launch.</p></details>
         </div>
       </div>
     </section>
@@ -398,13 +413,13 @@
     <section class="section on-ink" id="contact">
       <div class="container cta-grid">
         <div class="rv">
-          <h2 class="h1 balance">Get started.</h2>
-          <p class="lead">Tell us where your money goes. We'll come back within one business day with a short call.</p>
+          <h2 class="h1 balance">Join the waitlist.</h2>
+          <p class="lead">We're not taking customers yet. Tell us where your money goes and we'll be in touch before we launch.</p>
           <div class="cta-contact">
             <a href="mailto:info@faststrait.com">info@faststrait.com</a>
           </div>
         </div>
-        <form class="form rv" data-lead="Early access" novalidate>
+        <form class="form rv" data-lead="Waitlist" novalidate>
           <input class="hp" type="text" name="company_website" tabindex="-1" autocomplete="off" aria-hidden="true">
           <div><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required></div>
           <div><label for="f-email">Work email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
@@ -425,7 +440,7 @@
             </div>
           </fieldset>
           <div class="full"><label for="f-msg">Anything else</label><textarea id="f-msg" name="message" placeholder="Countries, currencies, how you pay today"></textarea></div>
-          <div class="full"><button class="btn btn-teal" type="submit">Request early access</button></div>
+          <div class="full"><button class="btn btn-teal" type="submit">Join the waitlist</button></div>
           <p class="form-status full" role="status" hidden></p>
           <p class="form-note full">We use your details only to reply to you. <a href="privacy.html">Privacy notice</a>.</p>
         </form>
@@ -448,7 +463,7 @@
         <div><h4>Legal</h4><ul><li><a href="privacy.html">Privacy</a></li><li><a href="mailto:info@faststrait.com">info@faststrait.com</a></li></ul></div>
       </div>
       <div class="footer-legal">
-        <p>FastStrait is not a bank. Payment and conversion services are provided together with licensed and regulated partners, and are subject to customer verification and South African exchange control regulations. Kloof Trading and the figures shown in product screens are illustrative. Coastlines from Natural Earth.</p>
+        <p>FastStrait is not a bank and is not yet operating. It does not currently provide payment or currency conversion services, take on customers or accept funds. Once launched, these services will be provided together with licensed and regulated partners, subject to customer verification and South African exchange control regulations. Kloof Trading and the figures shown in product screens are illustrative. Coastlines from Natural Earth.</p>
         <p>© <span data-year>2026</span> FastStrait</p>
       </div>
     </div>
@@ -459,7 +474,7 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
   <script src="assets/js/chart.js?v=ec420854" defer></script>
-  <script src="assets/js/main.js?v=f2d031e7" defer></script>
+  <script src="assets/js/main.js?v=a47cc54b" defer></script>
   <script src="assets/js/film.js?v=d4d95303" defer></script>
 </body>
 </html>
